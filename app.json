@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "slug": "school-tree",
+    "version": "1.0.0",
+    "android": {
+      "versionCode": 1,
+      "package": "com.parentalert.schooltree"
+    },
+    "ios": {
+      "buildNumber": "1"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "acd8fc60-6bbe-4c6b-8d9c-4c0b57c79ff4"
+      }
+    }
+  }
+}
